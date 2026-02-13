@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumière Dining | Modern Restaurant Experience</title>
+    <meta name="description" content="Experience gourmet dining with Lumière. Order burgers, pizzas, and more with our seamless modern interface.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body data-theme="light">
+    <header id="header">
+        <a href="#" class="logo">LUMIÈRE</a>
+        <div class="nav-controls">
+            <button class="btn-icon" id="theme-toggle" aria-label="Toggle dark mode">
+                <i class="fas fa-moon"></i>
+            </button>
+            <div class="cart-icon-wrapper">
+                <button class="btn-icon" id="cart-toggle" aria-label="View cart">
+                    <i class="fas fa-shopping-bag"></i>
+                </button>
+                <span id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Flavors of Light</h1>
+            <p>Indulge in a premium culinary journey where modern aesthetics meet traditional craftsmanship.</p>
+            <a href="#menu" class="btn-primary">Explore Menu</a>
+        </section>
+
+        <section class="container" id="menu">
+            <div class="section-title">
+                <h2>Our Specialties</h2>
+                <p>Hand-picked ingredients curated for perfection</p>
+            </div>
+
+            <div class="filter-wrapper">
+                <button class="filter-btn active" data-category="all">All</button>
+                <button class="filter-btn" data-category="burgers">Burgers</button>
+                <button class="filter-btn" data-category="pizzas">Pizzas</button>
+                <button class="filter-btn" data-category="desserts">Desserts</button>
+                <button class="filter-btn" data-category="drinks">Drinks</button>
+            </div>
+
+            <div class="menu-grid" id="menu-grid">
+                <!-- Menu items will be injected by JavaScript -->
+            </div>
+        </section>
+    </main>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-sidebar glass" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Order</h3>
+            <button class="btn-icon" id="close-cart">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be injected here -->
+            <p style="text-align: center; color: var(--text-muted); margin-top: 2rem;">Your cart is empty</p>
+        </div>
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>Total</span>
+                <span id="cart-total">$0.00</span>
+            </div>
+            <button class="checkout-btn">Checkout Now</button>
+        </div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+</html>
